@@ -1,0 +1,58 @@
+body{
+    background-color:rgb(156, 144, 144);
+    margin: auto;
+    max-width: 500px;
+    padding: 20px;
+    border: 5px solid black;
+}
+.open{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.left{
+    color: black;
+}
+.right{
+    display: flex;
+    gap: 10px;
+    color: brown;
+}
+.intro::first-letter{
+    font-size: 1.5rem;
+    font-weight: 1.5rem;
+    color: rgb(250, 5, 5);
+}
+.intro{
+    color: rgb(41, 41, 124);
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: left;
+    width: 300px;
+}
+.off{
+    display: flex;
+    justify-content: space-between;
+}
+.secoundleft img{
+    height: 250px;
+    width: 250px;
+}
+.secoundoff::first-letter{
+    font-size: 2rem;
+    font-weight: 2rem;
+    color: rgb(42, 3, 3);
+}
+.secoundoff{
+    width: 200px;
+    color: rgb(74, 74, 16);
+}
+.name{
+    color: rgb(19, 18, 18);
+}
+.same{
+    color: rgb(250, 249, 249);
+}
+.pto{
+    display: flex;
+    justify-content: flex-end;
+}
